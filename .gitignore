@@ -1,0 +1,5 @@
+.env
+telediscDB
+telediscDB-journal
+telediscDB-wal
+telediscDB-shm
